@@ -13,8 +13,8 @@
 
 >  Información General
 
-- Nombre de la Solución:
-- Objetivo:
+- Nombre de la Solución: Administración centralizada de promociones Club (cupones) en la plataforma LMS de Lealtad. *(RF01)*
+- Objetivo: Centralizar la administración de promociones Club, integrar cupones aplicados por transacción desde PDV y e-commerce mediante API REST, y generar reportes de uso por usuario. Alcance según `02_ReqsDefinition.md` y `03_AcceptCriteria.md`. *(Propuesta; alcance de RF09, RF11 y RF12 pendiente de confirmar)*
 
 ---
 
@@ -33,8 +33,10 @@
 
 | Componente | Tipo          | Descripción | Dependencia |
 | ---------- | ------------- | ----------- | ----------- |
-|            |               |             |             |
-|            |               |             |             |
+| PDV Plexus | Origen        | Envía transacciones con cupón aplicado al LMS. *(RF03, pendiente detalle de envío)* | API REST |
+| CX+ / PDV no Plexus | Origen | Envía transacciones con cupón aplicado; hoy no envía el detalle de cupones. *(RF03)* | API REST |
+| E-commerce | Origen   | Intercambia promociones y transacciones con el LMS. *(RF02)* | API REST |
+| LMS Lealtad | Destino | Administra promociones Club, recibe transacciones y genera reportes. *(RF01, RF02, RF10)* | Plataforma LMS |
 
 
 
@@ -48,13 +50,13 @@
 
 | Categoría            | Tecnología |
 | -------------------- | ---------- |
-| Plataforma           |            |
-| IDE                  |            |
-| Lenguaje             |            |
-| Frameworks           |            |
-| Base de Datos        |            |
-| Librerías            |            |
-| Control de Versiones |            |
+| Plataforma           | LMS de Lealtad (confirmado) |
+| IDE                  | Pendiente |
+| Lenguaje             | Pendiente |
+| Frameworks           | Pendiente |
+| Base de Datos        | Pendiente |
+| Librerías            | Pendiente |
+| Control de Versiones | Pendiente |
 
 ---
 
@@ -192,8 +194,10 @@
 
 | Elemento | Descripción |
 | -------- | ----------- |
-|          |             |
-|          |             |
+| Trazabilidad | Registro del detalle de cupón por transacción y usuario. *(RF03, EH02)* |
+| Reportes | Reporte de uso de cupones por usuario sin extracción manual. *(RF10, EH03)* |
+| Auditoría de parametrización | Pendiente: no documentado. |
+| Retención y respaldo | Pendiente: no documentado. |
 
 - 
 
@@ -242,12 +246,12 @@
 
 | Elemento      | Implementación |
 | ------------- | -------------- |
-| Autenticación |                |
-| Autorización  |                |
-| Roles         |                |
-| Permisos      |                |
-| Cifrado       |                |
-| Auditoría     |                |
+| Autenticación | Pendiente: mecanismo de autenticación de APIs REST no definido. *(02, Seguridad)* |
+| Autorización  | Pendiente: no definido. |
+| Roles         | Pendiente: no definido. |
+| Permisos      | Pendiente: no definido. |
+| Cifrado       | Pendiente: cifrado y normativa de protección de datos de perfiles de socios. |
+| Auditoría     | Pendiente: auditoría de cambios de parametrización. |
 
 >  **GUIA**
 > Principio de mínimo privilegio. | 
@@ -265,10 +269,10 @@
 
 | Tipo de Error | Comportamiento Esperado | Mensaje al Usuario |
 | ------------- | ----------------------- | ------------------ |
-| Funcional     |                         |                    |
-| Técnico       |                         |                    |
-| Integración   |                         |                    |
-| Seguridad     |                         |                    |
+| Funcional     | Rechazar o no aplicar la promoción fuera de vigencia, canal/sucursal no participante, límite de usos o audiencia no cumplida. *(EU01 a EU04)* | Pendiente |
+| Técnico       | Pendiente: no documentado. | Pendiente |
+| Integración   | Pendiente: comportamiento ante fallo de la integración API no definido (EU06 eliminado por decisión). | Pendiente |
+| Seguridad     | Pendiente: no definido. | Pendiente |
 
 >  **GUIA**
 > Registro de errores. | 
@@ -323,6 +327,8 @@
 ### Flujo de Funcionamiento General
 
 > Describir la secuencia operativa de la solución.
+
+> Paso 1: PDV o e-commerce envía la transacción con cupón aplicado a la API REST. Paso 2: el LMS valida vigencia, canal, sucursal, audiencia y límite de usos. Paso 3: el LMS registra el detalle del cupón por transacción y usuario. Paso 4: el LMS genera el reporte de uso por usuario. Resultado: trazabilidad de promociones sin extracción manual. *(Propuesta basada en EH02, EH03, EU01 a EU04)*
 
 > Paso 1 / Procedimiento 1.
 
