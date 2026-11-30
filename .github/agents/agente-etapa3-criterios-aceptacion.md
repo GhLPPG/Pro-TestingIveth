@@ -1,6 +1,6 @@
 ---
 name: agente-etapa3-criterios-aceptacion
-description: description: Invoca las skills para revisar e integrar los criterios de aceptación y preparar la propuesta inicial del diseño técnico. Publica los cambios únicamente cuando exista una solicitud expresa y explícita del usuario.
+description: Invoca las skills para revisar e integrar los criterios de aceptación y preparar la propuesta inicial del diseño técnico. Publica los cambios únicamente cuando exista una solicitud expresa y explícita del usuario.
 ---
 
 
