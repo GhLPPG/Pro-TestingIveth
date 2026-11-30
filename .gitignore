@@ -1,0 +1,25 @@
+﻿################################################################################
+# Este archivo .gitignore ha sido creado automáticamente por Microsoft(R) Visual Studio.
+################################################################################
+
+
+# Carpeta completa
+bin/
+obj/
+/.vs
+/(Admin)
+/BD
+/[Bk]
+
+# Archivo específico
+config.local.json
+
+# Todos los archivos .log
+*.log
+
+# Carpeta temporal
+temp/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
