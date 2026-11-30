@@ -24,6 +24,10 @@
 | EH05 | Dado que una promoción de % a SKU con volumen mínimo, cuando se alcanza el volumen, entonces aplica el % al SKU. *(RF05)* |
 | EH06 | Dado que una promoción de producto de regalo, cuando se compran X piezas, entonces el producto indicado se entrega sin costo. *(RF06)* |
 | EH07 | Dado que un socio cumple la audiencia configurada, cuando realiza una compra, entonces la promoción le aplica. *(RF07)* |
+| EH08 | Dado que Lealtad & CRM configura un porcentaje de bonificación para un concesionario, cuando guarda la configuración, entonces el porcentaje queda asociado a ese concesionario. *(RF09; alcance por confirmar)* |
+| EH09 | Dado que una transacción con promoción Club aplicada, cuando se genera la bonificación, entonces la bonificación en nota de crédito corresponde al descuento aplicado. *(RF11, NE01; mecánica de cálculo y generación de NC pendientes)* |
+| EH10 | Dado que una transacción con cupón aplicado, cuando se emite el ticket, entonces muestra los últimos caracteres del cupón y el descuento aplicado. *(RF12; alcance pendiente de confirmar)* |
+| EH11 | Dado que un socio cumple la recurrencia de compra configurada, cuando realiza una compra, entonces se aplica el % de descuento al total. *(RF04)* |
 
 ---
 
@@ -45,7 +49,6 @@
 | EU03 | Dado que el usuario alcanzó el límite de usos, cuando intenta usar el cupón, entonces se rechaza. *(NE02; valor pendiente)* |
 | EU04 | Dado que el socio no cumple la audiencia, cuando intenta usar el cupón, entonces no se aplica. *(RF07)* |
 | EU05 | Dado que dos promociones no son convivientes, cuando se intentan aplicar al mismo producto, entonces solo se aplica una. *(NE06, NE07; reglas pendientes)* |
-| EU06 | **Pendiente:** comportamiento ante fallo de la integración API (no documentado). |
 
 ---
 
