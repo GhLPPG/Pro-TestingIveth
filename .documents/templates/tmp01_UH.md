@@ -6,17 +6,17 @@
 
 ### HISTORIA Y PROPOSITO
 
-> Definir el problema / necesidad desde la perspectiva del usuario [ <span style="color:#c1e8c1">Discovery</span> ]
+> Definir el problema / necesidad desde la perspectiva del usuario
 
 - Escribe aquí ....... **Quien** [Rol del usuario / Beneficiario]
   **Que Quiere** [Realizar una acción / Funcionalidad]
- **Para que** [Lograr un objetivo / Obtener un valor]
+   **Para que** [Lograr un objetivo / Obtener un valor]
 
  ---
 
 #### Mapeo del Proceso Actual (**)
 
-> Realizar un "walkthrough"" del proceso para conocer cómo funciona (****Opcional**)  [ <span style="color:#c1e8c1">Discovery</span> ]
+> Realizar un "walkthrough"" del proceso para conocer cómo funciona (****Opcional**)
 
 1. Escribe aquí los pasos o procedimientos.......
 
@@ -26,7 +26,7 @@
 
 ### OBJETIVO PRINCIPAL
 
-> La metas funcionales concretas del proyecto  [ <span style="color:#c1e8c1">Discovery</span> ]   [ <span style="color:#fad598">Análisis</span> ]
+> La metas funcionales concretas del proyecto 
 
 - Escribe aquí la metas u objetivo principal......
 
@@ -34,7 +34,7 @@
 
 #### Propuesta General de Solución (**)
 
-> Resumen de ALTO nivel de cómo el equipo planea resolver ese problema  (****Opcional**)  [<span style="color:#c1e8c1">Discovery</span>] [<span style="color:#fad598">Análisis</span>] [<span style="color:#9be4f2">Diseño</span>]
+> Resumen de ALTO nivel de cómo el equipo planea resolver ese problema  (****Opcional**) 
 
 - Describe aquí la propuesta general de solución.
 
