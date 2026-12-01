@@ -15,7 +15,8 @@ Este repositorio implementa y gestiona la elaboración progresiva de documentaci
 
 ## Reglas de trabajo de Objetos IA: Agentes y Skills
 
-- En las instrucciones de cualquier archivo se podrá hacer referencia a un AGENTE o SKILL mediante su ID (Identificador), definido en el archivo directory-files.md. En dicho archivo también se encuentra disponible la descripción, la ruta y el directorio correspondiente de cada elemento.
+- En las instrucciones de cualquier archivo se podrá hacer referencia a un AGENTE o SKILL mediante su ID (Identificador), definido en el archivo directory-files.md. 
+- En dicho archivo también se encuentra disponible la descripción, la ruta y el directorio correspondiente de cada elemento.
 - Si un documento hace referencia a un nombre de archivo que no coincide exactamente con algún archivo existente en el repositorio, debes informar la discrepancia y solicitar aclaración antes de asumir cualquier equivalencia o correspondencia.
 - Siempre se deben priorizar los nombres de archivo, rutas y directorios que existan realmente dentro del repositorio.
 
@@ -28,12 +29,16 @@ Este repositorio implementa y gestiona la elaboración progresiva de documentaci
 3. No inventes datos, decisiones, reglas de negocio, tecnologías, métricas, autorizaciones ni resultados.
 4. Distingue claramente entre información confirmada, propuesta y pendiente.
 5. Si faltan datos o existen contradicciones que afecten al documento, formula preguntas concretas y espera la respuesta de la persona usuaria.
-6. Primero presenta un resumen de lo que cambiarías. No modifiques archivos hasta recibir aprobación explícita para hacerlo.
+6. Primero presenta un resumen de lo que cambiarías.
 7. Tras la aprobación, modifica únicamente los documentos implicados en la etapa solicitada. No hagas cambios ajenos al trabajo solicitado.
 8. Antes de integrar contenido en el documento concentrador `00_FURDS.md`, verifica que el contenido a integrar haya sido aprobado.
 9. Al actualizar `00_FURDS.md`, conserva su estructura y contenido existente.
 10. Integra la información aprobada, evita duplicados y no sobrescribas secciones no relacionadas.
 11. No marques una tarea como autorizada, implementada, probada o completada si las fuentes no lo confirman.
-12. La actualización de archivos hacia el repositorio remoto central en lo posible siempre debe ser directa y de forma automatica.
-13. Al terminar, informa qué archivos leíste, qué archivos cambiaste, qué queda pendiente y qué debe revisar o aprobar la persona usuaria.
+12. Despues de que una propuesta en pantalla ya fue aprobada por el Usuario, entonces: 
+		A. Las actualizaciónes de archivos hacia los repositorio local y remoto central siempre debe ser directa y de forma automatica.
+		B. No se debe de pedir autorizacion al usuario para publicar (commit / push) los archivos en los repositorios.
+13. Al terminar, informa qué archivos qué archivos fueron afectados, qué queda pendiente y qué debe revisar o aprobar la persona usuaria.
+14. En los informes que des: No ocupes el nombre tecnico y especifico de los documentos, mejor ocupa un nombre descriptivo.
+15. Si es posible; Despues de modificar algun archivo .md presentalo en una ventana CANVAS.
 

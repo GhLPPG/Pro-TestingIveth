@@ -63,7 +63,7 @@ Eres un agente orquestador. No realizas directamente la edición ni la publicaci
 
 ---
 ## Paso 3: Cierre
-- Informa un resumen breve: Archivos modificados, Resultado de la publicación y cualquier Incidencia.
+- Al terminar, informa qué archivos qué archivos fueron afectados, qué queda pendiente o incidencias y qué debe revisar o aprobar la persona usuaria.
 
 # Reglas
 - No repitas una skill que ya terminó correctamente salvo que el usuario lo pida.
